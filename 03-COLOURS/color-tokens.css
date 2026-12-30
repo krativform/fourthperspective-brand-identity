@@ -1,0 +1,26 @@
+/* Fourth Perspective — Official Colour Tokens v1.0 */
+:root {
+  /* Primary Brand Colours */
+  --fp-charcoal: #292929;
+  --fp-navy: #111E2E;
+  --fp-parchment: #F7F5F0;
+
+  /* Restrained Accent */
+  --fp-sienna: #B85D30;
+  --fp-sienna-tint: #F5EBE5;
+
+  /* Secondary & Neutrals */
+  --fp-navy-soft: #1C2D42;
+  --fp-muted: #5A626D;
+  --fp-border: #E2DDD3;
+  --fp-surface-alt: #EFECE4;
+  --fp-white: #FFFFFF;
+
+  /* Semantic Status Colours */
+  --fp-status-enrolled: #1F6E43;
+  --fp-status-enrolled-bg: #E8F3EC;
+  --fp-status-pupillage: #8A5A19;
+  --fp-status-pupillage-bg: #F7EFE2;
+  --fp-status-alert: #9E2A2B;
+  --fp-status-alert-bg: #F9EBEB;
+}

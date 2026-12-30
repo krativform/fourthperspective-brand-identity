@@ -1,0 +1,20 @@
+/* Fourth Perspective — Official Typography Specification v1.0 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap');
+
+:root {
+  --fp-font-serif: 'Source Serif 4', 'Noto Serif Bengali', Georgia, serif;
+  --fp-font-sans: 'Inter', 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fp-font-bn-serif: 'Noto Serif Bengali', 'Source Serif 4', serif;
+  --fp-font-bn-sans: 'Noto Sans Bengali', 'Inter', sans-serif;
+  --fp-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type Scale (1rem = 16px) */
+  --fp-text-display: clamp(2.25rem, 4vw, 3.25rem);
+  --fp-text-h1: clamp(1.875rem, 3vw, 2.5rem);
+  --fp-text-h2: 1.625rem;
+  --fp-text-h3: 1.25rem;
+  --fp-text-lead: 1.125rem;
+  --fp-text-body: 1rem;
+  --fp-text-small: 0.875rem;
+  --fp-text-xs: 0.75rem;
+}

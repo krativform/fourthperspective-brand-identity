@@ -1,0 +1,33 @@
+/* Fourth Perspective — Digital & Website Design System Tokens v1.0 */
+@import '../03-COLOURS/color-tokens.css';
+@import '../04-TYPOGRAPHY/typography-spec.css';
+
+:root {
+  /* Layout & Grid */
+  --fp-container-max: 1200px;
+  --fp-reading-max: 72ch;
+  --fp-gutter: 24px;
+
+  /* Spacing System (4px base) */
+  --fp-space-1: 4px;
+  --fp-space-2: 8px;
+  --fp-space-3: 12px;
+  --fp-space-4: 16px;
+  --fp-space-6: 24px;
+  --fp-space-8: 32px;
+  --fp-space-12: 48px;
+  --fp-space-16: 64px;
+  --fp-space-24: 96px;
+
+  /* Borders & Radius (Restrained architectural geometry) */
+  --fp-radius-none: 0px;
+  --fp-radius-sm: 2px;
+  --fp-radius-md: 4px;
+  --fp-border-hairline: 1px solid var(--fp-border);
+  --fp-border-strong: 1.5px solid var(--fp-navy);
+
+  /* Motion */
+  --fp-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fp-duration-fast: 150ms;
+  --fp-duration-base: 240ms;
+}
